@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">LGM Prayer Times</string>
+    <string name="hello_world">Hello world!</string>
+    <string name="action_settings">Settings</string>
+    <string name="title_activity_open_settings">openSettings</string>
+    <string name="title_activity_main_activity2">MainActivity2Activity</string>
+
+    <string-array name="durationArray">
+        <item>10 min</item>
+        <item>15 min</item>
+        <item>20 min</item>
+        <item>30 min</item>
+        <item>45 min</item>
+        <item>60 min</item>
+    </string-array>
+
+    <string-array name="beforeXminutes">
+        <item>On time</item>
+        <item>Before 5 min</item>
+        <item>Before 10 min</item>
+        <item>Before 15 min</item>
+        <item>Before 20 min</item>
+        <item>Before 30 min</item>
+        <item>Before 45 min</item>
+        <item>Before 60 min</item>
+    </string-array>
+
+    <string-array name="durationValues">
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+    </string-array>
+
+    <string-array name="xValues">
+        <item>0</item>
+        <item>5</item>
+        <item>10</item>
+        <item>15</item>
+        <item>20</item>
+        <item>30</item>
+        <item>45</item>
+        <item>60</item>
+    </string-array>
+
+    <string-array name="azans">
+        <item>System Sound</item>
+        <item>Makkah Adhan</item>
+        <item>Medina Adhan</item>
+        <item>Egypt Adhan</item>
+        <item>India Adhan</item>
+        <item>Indonesia Adhan</item>
+        <item>Kuwait Adhan</item>
+        <item>Malaysia Adhan</item>
+        <item>Oman Adhan</item>
+        <item>Pakistan Adhan</item>
+        <item>Tunisia Adhan</item>
+        <item>Turkey Adhan</item>
+    </string-array>
+
+    <string-array name="azanValues">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+        <item>5</item>
+        <item>6</item>
+        <item>7</item>
+        <item>8</item>
+        <item>9</item>
+        <item>10</item>
+        <item>11</item>
+    </string-array>
+
+
+
+    <string name="title_activity_info">info</string>
+    <string name="title_activity_asd">AsdActivity</string>
+    <string name="title_activity_developer">developer</string>
+    <string name="adhan">The home screen widget must be used to ensure that ADHAN feature works everyday!</string>
+    <string name="silence">The home screen widget must be used to ensure that AUTO-SILENCE feature works everyday!</string>
+
+
+    <string name="webb"><u>leedsgrandmosque.com</u></string>
+    <string name="contactUrl"><u>zead29@gmail.com</u></string>
+    <string name="bbm"><u>C004C267D</u></string>
+    <string name="twitter"><u>@DrAdemZengin</u></string>
+
+    <string name="description">LGM Prayer Times shows the prayer times of the day which are from Leeds Grand Mosque website <a style="color:inherit; text-decoration:underline;" href="http://leedsgrandmosque.com">(leedsgrandmosque.com)</a>. The timetable is updated daily, if the device is connected to internet. The app will be functional as long as the grand mosque website structure is not changed. If the website structure is changed, an update will be released.
+
+
+						\n\n
+						<b><u>FEATURES:</u></b>
+						\n\n
+						<b>*Adhan</b>
+						\n
+						LGM Prayer Times notifies you for your preferred prayer times. You have the option to be notified at the exact time of the prayer or at some time before the prayer. You also have the option to choose adhan tone among 11 different adhan from around the world.
+						\n\n
+						<b>*Auto-silence</b>
+						\n
+						This feature silences your phone during your preferred jamaa times if it is enabled. You can set a silence duration for each prayer and for the jumuah prayer as well. As soon as your preferred silence period finishes, your phone will go back to the previous sound profile that you normally use.
+
+						\n\n
+						<b>*Hijri Calendar</b>
+						\n
+						Hijri day, month and year are shown in the app.
+						\n\n
+
+						**This app is not an official application of the Leeds Grand Mosque.</string>
+    <string name="title_activity_main2">MainActivity2</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+
+
+</resources>

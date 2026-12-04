@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<script src="moment.js"></script>
+<script src="moment-hijri.js"></script>
+<title>Date Converter</title>
+</head>
+
+<body>
+<script type="text/javascript">
+	var hicriAylar = ['Muharram'
+								, 'Safar'
+								, 'Rabi\' al-Awwal'
+								, 'Rabi\' al-Thani'
+								, 'Jumada al-Ula'
+								, 'Jumada al-Akhirah'
+								, 'Rajab'
+								, 'Sha’ban'
+								, 'Ramadhan'
+								, 'Shawwal'
+								, 'Thul-Qi’dah'
+								, 'Thul-Hijjah'
+								];
+	
+	function hicriAy (asd){ return hicriAylar[asd];}
+	
+	var m = moment();
+	//alert(m);
+	var hyear=m.iYear(); 
+	var hmonth=hicriAy(m.iMonth());
+	var hday=m.iDate();
+	
+
+    Android.setDay(hday, hmonth, hyear);
+
+	
+	
+</script>
+</body>
+</html>

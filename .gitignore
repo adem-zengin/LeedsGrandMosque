@@ -1,0 +1,34 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+
+# Files for the Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+.gradle/
+/app/build/
+/app/build/intermediates/javac/debug/compileDebugJavaWithJavac/classes/
+
+# Local configuration file (sdk path, etc.)
+local.properties
+
+# Log files / JVM crash logs
+hs_err_pid*
+*.log
+
+# IntelliJ / Android Studio related files
+*.iml
+.idea/caches/
+.idea/workspace.xml
+.idea/libraries/
+
+# Temporary / Screenshot files
+*.png

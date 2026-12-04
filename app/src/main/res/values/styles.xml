@@ -1,0 +1,42 @@
+<resources>
+
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+
+        <item name="colorPrimary">#eeeeee</item>
+        <item name="colorPrimaryDark">#333333</item>
+        <item name="colorAccent">#0480b0</item>
+        <item name="android:windowBackground">@color/windowBack</item>
+        <item name="android:colorBackground">#ffffff</item>
+        <item name="android:textColor">#333333</item>
+
+    </style>
+    <style name="AppThemeAction" parent="Base.Theme.AppCompat.Light">
+        <!-- Customize your theme here. -->
+        <item name="android:windowActionBarOverlay">false</item>
+        <item name="colorPrimary">#eeeeee</item>
+        <item name="colorPrimaryDark">#333333</item>
+        <item name="colorAccent">#0480b0</item>
+        <item name="android:windowBackground">@color/windowBack</item>
+        <item name="android:colorBackground">#ffffff</item>
+        <item name="android:textColor">#333333</item>
+
+
+    </style>
+
+
+    <color name="darkColor">#333333</color>
+    <color name="linkColor">#0480b0</color>
+
+    <color name="textColor">#333333</color>
+    <color name="windowBack">#ffffff</color>
+    <dimen name="padding">20dp</dimen>
+
+
+
+
+    <style name="splashScreenTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@layout/splash</item>
+
+    </style>
+</resources>
